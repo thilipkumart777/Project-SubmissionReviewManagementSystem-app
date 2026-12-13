@@ -1,0 +1,67 @@
+[
+  {
+    "title": "FSD-11 Spring Boot Architecture Document",
+    "description": "Initial submission covering MongoDB schema design and JWT role-based security.",
+    "contentUrl": "https://github.com/example/fsd11-architecture",
+    "contributorName": "Asha Nair",
+    "contributorEmail": "asha@contributor.test",
+    "status": "PENDING",
+    "reviewerComment": null,
+    "reviewedBy": null,
+    "resubmissionCount": 0,
+    "createdAt": "2026-12-13T10:10:00",
+    "updatedAt": "2026-12-13T10:10:00"
+  },
+  {
+    "title": "REST API Endpoint Specification",
+    "description": "Detailed endpoint documentation for contributor submission and reviewer evaluation.",
+    "contentUrl": "https://github.com/example/fsd11-api-spec",
+    "contributorName": "Asha Nair",
+    "contributorEmail": "asha@contributor.test",
+    "status": "REJECTED",
+    "reviewerComment": "Please add error response status codes for 400 and 403.",
+    "reviewedBy": "ravi@reviewer.test",
+    "resubmissionCount": 1,
+    "createdAt": "2026-12-13T09:00:00",
+    "updatedAt": "2026-12-13T09:30:00"
+  },
+  {
+    "title": "JWT Token Security & RBAC Filter Flow",
+    "description": "Implementation of stateless JWT filter and role-based endpoint guards.",
+    "contentUrl": "https://github.com/example/fsd11-jwt-rbac",
+    "contributorName": "Karthik Raj",
+    "contributorEmail": "karthik@contributor.test",
+    "status": "APPROVED",
+    "reviewerComment": "Clean filter chain and role validation.",
+    "reviewedBy": "ravi@reviewer.test",
+    "resubmissionCount": 0,
+    "createdAt": "2026-12-13T08:30:00",
+    "updatedAt": "2026-12-13T09:15:00"
+  },
+  {
+    "title": "MongoDB Indexing & Persistence Layer",
+    "description": "Unique email index and repository query optimization for submissions.",
+    "contentUrl": "https://github.com/example/fsd11-mongodb",
+    "contributorName": "Meera Sundaram",
+    "contributorEmail": "meera@contributor.test",
+    "status": "REJECTED",
+    "reviewerComment": "Maximum resubmission count reached; please review edge cases.",
+    "reviewedBy": "priya@reviewer.test",
+    "resubmissionCount": 2,
+    "createdAt": "2026-12-13T08:00:00",
+    "updatedAt": "2026-12-13T09:45:00"
+  },
+  {
+    "title": "Frontend Integration & CORS Policy",
+    "description": "API contract and CORS configuration for React/Angular frontend client.",
+    "contentUrl": "https://github.com/example/fsd11-cors",
+    "contributorName": "Karthik Raj",
+    "contributorEmail": "karthik@contributor.test",
+    "status": "PENDING",
+    "reviewerComment": null,
+    "reviewedBy": null,
+    "resubmissionCount": 1,
+    "createdAt": "2026-12-13T10:25:00",
+    "updatedAt": "2026-12-13T10:25:00"
+  }
+]

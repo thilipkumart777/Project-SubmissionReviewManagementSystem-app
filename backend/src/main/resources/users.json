@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Asha Nair",
+    "email": "asha@contributor.test",
+    "password": "Password@123",
+    "role": "CONTRIBUTOR",
+    "createdAt": "2026-12-13T10:00:00"
+  },
+  {
+    "name": "Karthik Raj",
+    "email": "karthik@contributor.test",
+    "password": "Password@123",
+    "role": "CONTRIBUTOR",
+    "createdAt": "2026-12-13T10:02:00"
+  },
+  {
+    "name": "Meera Sundaram",
+    "email": "meera@contributor.test",
+    "password": "Password@123",
+    "role": "CONTRIBUTOR",
+    "createdAt": "2026-12-13T10:04:00"
+  },
+  {
+    "name": "Ravi Kumar",
+    "email": "ravi@reviewer.test",
+    "password": "Password@123",
+    "role": "REVIEWER",
+    "createdAt": "2026-12-13T10:06:00"
+  },
+  {
+    "name": "Priya Menon",
+    "email": "priya@reviewer.test",
+    "password": "Password@123",
+    "role": "REVIEWER",
+    "createdAt": "2026-12-13T10:08:00"
+  }
+]
