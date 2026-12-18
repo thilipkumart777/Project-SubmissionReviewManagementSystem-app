@@ -4,6 +4,12 @@
 
 A Spring Boot + MongoDB REST API implementing a **Submission Review Management System** with stateless JWT authentication, role-based access control (`CONTRIBUTOR` and `REVIEWER`), and a strict **maximum 2 resubmissions per entry** business rule.
 
+## Live Deployment
+
+- **Backend API (Render):** https://project-submissionreviewmanagementsystem.onrender.com
+- **Swagger UI:** https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/
+
+
 ## Tech Stack
 
 * **Java 17** & **Spring Boot 3.4.3**
