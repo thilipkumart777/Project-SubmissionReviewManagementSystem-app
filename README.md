@@ -6,8 +6,7 @@ A Spring Boot + MongoDB REST API implementing a **Submission Review Management S
 
 ## Live Deployment
 
-- **Backend API (Render):** https://project-submissionreviewmanagementsystem.onrender.com
-- **Swagger UI:** https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/
+- **Backend API (Render):** [https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/](https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/)
 
 
 ## Tech Stack
