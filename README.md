@@ -57,8 +57,11 @@ Authorization: Bearer <your_jwt_token>
 | `GET` | `/api/submissions` | `REVIEWER` | Retrieve all submissions across all contributors |
 | `GET` | `/api/submissions/{id}` | Authenticated (`CONTRIBUTOR` / `REVIEWER`) | Retrieve full details of a single submission by ID |
 | `PATCH` | `/api/submissions/{id}/review` | `REVIEWER` | Approve or reject a submission with an optional comment |
-| `GET` | `/swagger-ui.html` | Public | Interactive Swagger UI API documentation |
-| `GET` | `/v3/api-docs` | Public | OpenAPI 3.0 JSON specification |
+
+### API Documentation (separate from the 8 application API endpoints)
+
+- **Swagger UI:** [Open Swagger UI](/swagger-ui/index.html)
+- **OpenAPI specification:** `/v3/api-docs`
 
 ---
 
